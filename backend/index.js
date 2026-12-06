@@ -2,6 +2,7 @@ const express = require('express')
 const cors = require('cors')
 const app = express();
 const mongoose = require('mongoose')
+const password = process.argv[2]
 const url = `mongodb+srv://nedmugala_db_user:${password}@cluster0.crgyjmr.mongodb.net/?appName=Cluster0` 
 mongoose.set('strictQuery', false)
 
